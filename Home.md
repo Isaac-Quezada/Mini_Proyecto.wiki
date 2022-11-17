@@ -1,8 +1,9 @@
 # Mini_Proyecto
 
-- Programacion Funcional Y Reactiva
-- 15/11/2022
 - Isaac Quezada
+- 15/11/2022
+- Programacion Funcional Y Reactiva
+
 
 
 # TABLA
